@@ -3,6 +3,10 @@
 
 Pure-stdlib procedural illustration. Renders at 2x and box-downsamples
 to a 1024x1024 PNG for clean anti-aliased edges.
+
+The scene is deliberately wordless: the tension of the duel is carried
+entirely by the two facing silhouettes and the cat-hair tumbleweed
+drifting between them, so no text is drawn anywhere in the frame.
 """
 import math
 import os
